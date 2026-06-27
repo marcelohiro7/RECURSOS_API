@@ -1,0 +1,22 @@
+# Ambiente virtual Python (não precisa ir para o container)
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de desenvolvimento
+*.md
+.git/
+.gitignore
+
+# Arquivos do Docker em si (não precisam ser copiados)
+Dockerfile
+.dockerignore
+docker-compose.yml
